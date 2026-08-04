@@ -15,6 +15,8 @@ If you want to check out my work, check out this reading list:
 
 I also have contributed to the following papers:
 
+> Battino et al. July 2026 *Impact of 3D macro physics and nuclear physics on the s-process during He-flashes in Asymptotic Giant Branch stars*. The European Physical Journal A. [Access link](https://link.springer.com/article/10.1140/epja/s10050-026-01903-7)
+
 > Fryer et al. January 2026 *Propagating Uncertainties from Nuclear Physics to Gamma-Rays in Core Collapse Supernovae*. Preprint. [Access link](https://doi.org/10.48550/arXiv.2601.04464)
 
 > Fiori et al. January 2026 *Statistical Auroral Absorption Model Parameterized by AE Index*. Published in Journal of Geophysical Research: Space Physics. [Access link](https://doi.org/10.1029/2025JA034648)
