@@ -5,7 +5,7 @@ Particularly the intersection of nuclear physics and fluid dynamics at the end o
 Is that all I think about 🤔<br/><br/>
 If you want to check out my work, check out this reading list:
 
-> Issa & Herwig. January 2026. *Pre-Supernova O-C Shell Mergers Could Produce More 44Ti than the Explosion*. Submited to The Astrophysical Journal. [Access link](https://iopscience.iop.org/article/10.3847/1538-4357/ae6cee)
+> Issa & Herwig. January 2026. *Pre-Supernova O-C Shell Mergers Could Produce More 44Ti than the Explosion*. Published in The Astrophysical Journal. [Access link](https://iopscience.iop.org/article/10.3847/1538-4357/ae6cee)
 
 > Issa et al. January 2026. *3D Macro Physics and Light Odd-Z Element Production in O-C Shell Mergers: Implications for 40K Production and Radiogenic Heating Inventories of Rocky Exoplanets*. Published in The Astrophysical Journal. [Access link](https://doi.org/10.3847/1538-4357/ae2ad1)
 
